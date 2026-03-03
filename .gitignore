@@ -1,0 +1,52 @@
+# ===========================================================================
+# SecureRAG .gitignore
+# CRITICAL: Prevents sensitive data from being pushed to version control.
+# ===========================================================================
+
+# --- Vector database (contains embedded document data) ---
+chroma_db/
+test_chroma_db/
+
+# --- Uploaded documents (user-sensitive files) ---
+uploads/
+documents/
+data/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+*.conda/
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Environment files (may contain secrets) ---
+.env
+.env.local
+
+# --- Model cache (large files, download separately) ---
+models/
+*.bin
+*.gguf
+
+# --- Logs ---
+*.log
